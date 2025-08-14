@@ -1,0 +1,12 @@
+OPTIMIZATIONS USED
+1. Changed nBuckets to a fixed size of 2^17 instead of the array
+2. Removed hash function, inlined it
+3. Inlined strcmp function
+4. Removed all instances of push/pop
+5. Used andq to get rid of idivq
+
+Lookup-bench  TIME s.mmm
+hash-c 1.980
+hash-asm 1.567
+hash-op 1.107
+
